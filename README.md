@@ -25,4 +25,4 @@ O sistema entrega um output claro para suporte operacional:
 - Ganho de tempo na rotina de auditoria interna, focando a atenção humana apenas no que realmente apresenta risco.
 
 ---
-*Projeto desenvolvido como parte do portfólio técnico em Finanças Corporativas.*
+Feito por Lucas Melo | *Projeto desenvolvido como parte do portfólio técnico em Finanças Corporativas.*
